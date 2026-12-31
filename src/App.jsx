@@ -35,7 +35,7 @@ export default function App() {
 
   return (
     <div
-      style={{ fontFamily: "'Josefin Sans', sans-serif" }}
+      style={{ fontFamily: "'Poppins', sans-serif" }}
       className="min-h-screen flex flex-col bg-white text-[#102D63] selection:bg-[#F5B51B] selection:text-[#102D63]"
     >
       <TopBar />
